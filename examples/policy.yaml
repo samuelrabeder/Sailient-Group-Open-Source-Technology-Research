@@ -1,0 +1,8 @@
+version: 1
+rules:
+  - id: human-review
+    effect: require
+    description: A reviewer confirms the proposed handover.
+  - id: local-processing
+    effect: allow
+    description: Validation may run locally against synthetic data.

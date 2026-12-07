@@ -1,0 +1,2 @@
+INFO applicant=fixture-user@example.invalid token=synthetic-value
+INFO simulated handover saved with status=needs-review

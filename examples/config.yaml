@@ -1,0 +1,6 @@
+version: 1
+sanitizer:
+  redact_email: true
+  credential_fields:
+    - access_marker
+  replacement: "[REDACTED]"

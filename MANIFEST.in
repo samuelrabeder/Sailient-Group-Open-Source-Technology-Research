@@ -1,0 +1,7 @@
+include README.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md
+include GOVERNANCE.md ROADMAP.md CHANGELOG.md SUPPORT.md NOTICE
+recursive-include docs *.md
+recursive-include research *.md
+recursive-include examples *.md *.csv *.json *.log *.yaml
+recursive-include tests *.py
+include scripts/check_docs.py
